@@ -286,4 +286,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1642-furthest-building-you-can-reach](https://github.com/Vinod1403/LeetGo/tree/master/1642-furthest-building-you-can-reach) |
+## Database
+|  |
+| ------- |
+| [0585-investments-in-2016](https://github.com/Vinod1403/LeetGo/tree/master/0585-investments-in-2016) |
 <!---LeetCode Topics End-->
